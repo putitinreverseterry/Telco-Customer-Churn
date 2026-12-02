@@ -26,6 +26,6 @@ Power BI for data visualization
 
     Data Cleaning
 
-
+Data appeared to be cleaned prior to access through Kaggle. Regardless, I conducted data cleaning through SQL to identify null values and duplicates. Those steps can be found here.
 
 
