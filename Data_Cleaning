@@ -1,0 +1,25 @@
+--Query to replace TotalCharges data type--
+
+create or replace table `Telco_Customer_Churn.Churn_table` as
+select  customerID,
+  gender,
+  SeniorCitizen,
+  Partner,
+  Dependents,
+  tenure,
+  PhoneService,
+  MultipleLines,
+  InternetService,
+  OnlineSecurity,
+  OnlineBackup,
+  DeviceProtection,
+  TechSupport,
+  StreamingTV,
+  StreamingMovies,
+  Contract,
+  PaperlessBilling,
+  PaymentMethod,
+  MonthlyCharges,
+safe_cast(TotalCharges as float64) as TotalCharges, 
+churn
+from `Telco_Customer_Churn.Churn_table` 
