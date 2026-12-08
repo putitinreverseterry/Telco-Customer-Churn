@@ -24,8 +24,13 @@ Excel for inital data examination
 SQL via Google BigQuery for data cleaning, data exploration, and querying
 Power BI for data visualization
 
+Data Exploration
+
+I conducted data cleaning through SQL to identify null values and duplicates. Those steps can be found here.
+
+
 Data Cleaning
 
-Data appeared to be cleaned prior to access through Kaggle. Regardless, I conducted data cleaning through SQL to identify null values and duplicates. Those steps can be found here.
+Data appeared to be cleaned prior to access through Kaggle. However, the data type for "TotalCharges" was presented in the form of a string while "MonthlyCharges" was presented in the form of a float. I replaced the table to make both data types match as floats. 
 
 
