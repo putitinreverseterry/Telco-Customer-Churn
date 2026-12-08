@@ -1,0 +1,41 @@
+--Query to check for null values--
+
+SELECT
+  COUNTIF(customerID IS NULL) AS customerID_Nulls,
+  COUNTIF(gender IS NULL) AS gender_Nulls,
+  COUNTIF(SeniorCitizen IS NULL) AS SeniorCitizen_Nulls,
+  COUNTIF(Partner IS NULL) AS Partner_Nulls,
+  COUNTIF(Dependents IS NULL) AS Dependents_Nulls,
+  COUNTIF(tenure IS NULL) AS tenure_Nulls,
+  COUNTIF(PhoneService IS NULL) AS PhoneService_Nulls,
+  COUNTIF(MultipleLines IS NULL) AS MultipleLines_Nulls,
+  COUNTIF(InternetService IS NULL) AS InternetService_Nulls,
+  COUNTIF(OnlineSecurity IS NULL) AS OnlineSecurity_Nulls,
+  COUNTIF(OnlineBackup IS NULL) AS OnlineBackup_Nulls,
+  COUNTIF(DeviceProtection IS NULL) AS DeviceProtection_Nulls,
+  COUNTIF(TechSupport IS NULL) AS TechSupport_Nulls,
+  COUNTIF(StreamingTV IS NULL) AS StreamingTV_Nulls,
+  COUNTIF(StreamingMovies IS NULL) AS StreamingMovies_Nulls,
+  COUNTIF(Contract IS NULL) AS Contract_Nulls,
+  COUNTIF(PaperlessBilling IS NULL) AS PaperlessBilling_Nulls,
+  COUNTIF(PaymentMethod IS NULL) AS PaymentMethod_Nulls,
+  COUNTIF(MonthlyCharges IS NULL) AS MonthlyCharges_Nulls,
+  COUNTIF(TotalCharges IS NULL) AS TotalCharges_Nulls,
+  COUNTIF(Churn IS NULL) AS Churn_Nulls
+from `Telco_Customer_Churn.Churn_table`;
+
+--Query returned 11 rows with null values in TotalCharges. That is ok since the corresponding tenure for each row is 0 months--
+
+select *
+from `Telco_Customer_Churn.Churn_table`
+where TotalCharges is null
+
+--Check for duplciates--
+
+SELECT
+  customerID,
+  COUNT(*) AS Duplicate_Count
+FROM `Telco_Customer_Churn.Churn_table`
+GROUP BY customerID
+HAVING COUNT(*) > 1
+ORDER BY Duplicate_Count DESC;
