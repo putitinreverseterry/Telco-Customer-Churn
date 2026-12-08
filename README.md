@@ -1,6 +1,6 @@
 # Telco-Customer-Churn
 
-    Introduction
+Introduction
 
 A common issue for telecommunication services or companies that provide recurring services is retaining its customers. These customers may cancel services on their own for a variety of reasons. This is called churn. Churn is detrimental for business success because it results in missed revenue opporunity. 
 
@@ -8,7 +8,7 @@ In this project, I will analyze the dataset titled "IBM Telco Customer Churn" to
 
 This project is designed to explore important customer data to understand patterns in customer churn. These insights will allow us to make more educated data-driven decisions that could boost revenue long-term and build a stronger connection with our customers. 
 
-    Driving Questions and Key Performance Indicators
+Driving Questions and Key Performance Indicators
 
 1. What percent of customers are churning?
 2. Does a shorter or longer tenure associate with churn rates?
@@ -18,13 +18,13 @@ This project is designed to explore important customer data to understand patter
 Based on this information, we need to decide which groups should be targeted to address larger churn rates and what advice would be helpful to target these rates. 
 
 
-    Tools 
+Tools 
 
 Excel for inital data examination
 SQL via Google BigQuery for data cleaning, data exploration, and querying
 Power BI for data visualization
 
-    Data Cleaning
+Data Cleaning
 
 Data appeared to be cleaned prior to access through Kaggle. Regardless, I conducted data cleaning through SQL to identify null values and duplicates. Those steps can be found here.
 
