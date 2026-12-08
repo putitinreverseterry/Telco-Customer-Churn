@@ -20,8 +20,8 @@ Based on this information, we need to decide which groups should be targeted to 
 
 Tools 
 
-Excel for inital data examination
-SQL via Google BigQuery for data cleaning, data exploration, and querying
+Excel for inital data examination,
+SQL via Google BigQuery for data cleaning, data exploration, and querying,
 Power BI for data visualization
 
 Data Exploration
