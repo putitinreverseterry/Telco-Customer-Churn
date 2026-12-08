@@ -28,9 +28,10 @@ Data Exploration
 
 I conducted data cleaning through SQL to identify null values and duplicates. Those steps can be found here.
 
-
 Data Cleaning
 
 Data appeared to be cleaned prior to access through Kaggle. However, the data type for "TotalCharges" was presented in the form of a string while "MonthlyCharges" was presented in the form of a float. I replaced the table to make both data types match as floats. 
 
+Data Analysis
 
+In this step, I conducted several SQL queries to gather relevant consumer behavior information. I gathered summary statistics in churn as a percentage of total customers. I then gathered stastics on average monthly chargers, total charges, and tenure. I then gathered chrun rate relative to contract type, internet service type, tenure length, monthly charges, and if they had received tech support. 
