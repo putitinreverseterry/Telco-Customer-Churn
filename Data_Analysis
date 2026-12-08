@@ -1,1 +1,83 @@
+--Returns customers, churned customers, returned customers, and overall churn rate--
 
+SELECT
+  COUNT(*) AS Total_Customers,
+  COUNTIF(Churn = TRUE) AS Churned_Customers,
+  COUNTIF(Churn = FALSE) AS Retained_Customers,
+  ROUND(
+    COUNTIF(Churn = TRUE) * 100.0 / COUNT(*), 2
+  ) AS Churn_Rate
+FROM `Telco_Customer_Churn.Churn_table`
+
+--Returns averages for monthly charges, total charges, and tenure--
+
+SELECT
+  ROUND(AVG(MonthlyCharges), 2) AS Avg_Monthly_Charges,
+  ROUND(AVG(TotalCharges), 2) AS Avg_Total_Charges,
+  ROUND(AVG(tenure), 2) AS Avg_Tenure
+FROM `Telco_Customer_Churn.Churn_table`
+
+--Returns churn rate by contract type--
+
+SELECT contract,
+  COUNT(*) as Total_Customers,
+  COUNTIF(Churn = TRUE) AS Churned_Customers,
+  ROUND(COUNTIF(Churn = TRUE) * 100.0 / COUNT(*), 2) AS Churn_Rate
+FROM `Telco_Customer_Churn.Churn_table`
+GROUP BY Contract
+ORDER BY Churn_Rate DESC
+
+--Returns churn rate by tenure length--
+
+SELECT
+  CASE
+    WHEN tenure BETWEEN 0 AND 5 THEN '0-5 Months'
+    WHEN tenure BETWEEN 6 AND 10 THEN '6-10 Months'
+    WHEN tenure BETWEEN 11 AND 15 THEN '11-15 Months'
+    WHEN tenure BETWEEN 16 AND 20 THEN '16-20 Months'
+    WHEN tenure BETWEEN 21 AND 25 THEN '21-25 Months'
+    WHEN tenure BETWEEN 26 AND 30 THEN '26-30 Months'
+    WHEN tenure BETWEEN 31 AND 35 THEN '31-35 Months'
+    WHEN tenure BETWEEN 36 AND 40 THEN '36-40 Months'
+    WHEN tenure BETWEEN 41 AND 45 THEN '41-45 Months'
+    WHEN tenure BETWEEN 46 AND 50 THEN '46-50 Months'
+    ELSE '51+ Months'
+  END AS Tenure_Group,
+  COUNT(*) AS Total_Customers,
+  COUNTIF(Churn = TRUE) AS Churned_Customers,
+  ROUND(COUNTIF(Churn = TRUE) * 100.0 / COUNT(*), 2) AS Churn_Rate
+FROM `Telco_Customer_Churn.Churn_table`
+GROUP BY Tenure_Group
+ORDER BY MIN(tenure)
+
+--Returns monthly charges relative to churn--
+
+SELECT
+  Churn,
+  COUNT(*) AS Total_Customers,
+  ROUND(AVG(MonthlyCharges), 2) AS Avg_Monthly_Charges,
+  ROUND(AVG(TotalCharges), 2) AS Avg_Total_Charges
+FROM `Telco_Customer_Churn.Churn_table`
+GROUP BY Churn
+
+--Returns churn rate by internet service type--
+
+SELECT
+  InternetService,
+  COUNT(*) AS Total_Customers,
+  COUNTIF(Churn = TRUE) AS Churned_Customers,
+  ROUND(COUNTIF(Churn = TRUE) * 100.0 / COUNT(*), 2) AS Churn_Rate
+FROM `Telco_Customer_Churn.Churn_table`
+GROUP BY InternetService
+ORDER BY Churn_Rate DESC
+
+--Returns churn rate by whether or not the customer had tech support--
+
+SELECT
+  TechSupport,
+  COUNT(*) AS Total_Customers,
+  COUNTIF(Churn = TRUE) AS Churned_Customers,
+  ROUND(COUNTIF(Churn = TRUE) * 100.0 / COUNT(*), 2) AS Churn_Rate
+FROM `Telco_Customer_Churn.Churn_table`
+GROUP BY TechSupport
+ORDER BY Churn_Rate DESC
