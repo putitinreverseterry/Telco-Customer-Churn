@@ -37,7 +37,9 @@ Data Analysis
 In this step, I conducted several SQL queries to gather relevant consumer behavior information. I gathered summary statistics in churn as a percentage of total customers. I then gathered stastics on average monthly chargers, total charges, and tenure. I then gathered chrun rate relative to contract type, internet service type, tenure length, monthly charges, and whether or not they had received tech support. 
 
 Dashboard
-<img width="599" height="338" alt="image" src="https://github.com/user-attachments/assets/09ec8751-5ed6-42f1-a0d4-377184cfeb30" />
+
+<img width="601" height="339" alt="image" src="https://github.com/user-attachments/assets/c84f5bdc-8a0b-4fdf-828e-2a5478327465" />
+
 
 Significant Takeaways
 1.
