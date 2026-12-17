@@ -42,4 +42,26 @@ Dashboard
 
 
 Significant Takeaways
-1.
+1. 1,869 of the 7,043 telecommunications customers churned, resulting in a 26.54% churn rate.
+2. The average customer tenure was just over 32 months with a maximum tenure of 72 months. A common occurence in the dashboard was higher churn rates for shorter tenures.
+3. The monthly charge group with the highest churn rate was $75-100 and the monthly charge group with the lowest churn rate was $0-25.
+4. The month-to-month contract type had a significantly larger churn rate than the next longest contract type (42.71% for month-to-month and 11.27% for one-year).
+5. Customers who did not receive tech support had a significantly higher churn rate than those who did (41.64% vs 15.17%).
+6. Customers who had Fiber Optic internet had a significantly higher churn rate than DSL and those without internet service (41.89% for Fiber Optic, 18.96% for DSL, and 7.40% for No Internet Service).
+
+It appears that a majority of churn is associated with shorter tenures, higher monthly costs, shorter contract types, Fiber Optic internet plans, and a lack of tech support use. The biggest issue IBM is facing in this scenario is a lack of customer commitment. This lack of commitment, paired with services issues, is making it difficult to maximize revenue.
+
+Suggestions
+1. Since Fiber Optic internet usage results in a higher churn rate compared to other internet services. It would be wise to investigate service quality and customer satisfaction to receive critical feedback to make Fiber Optic internet reliable.
+2. Since higher churn rates are present in customers with shorter tenures, prioritizing a strong relationship with new customers would be extremely beneficial. This could including informing these new customers of tech support, customer services, or any other helpful tool that would benefit the relationship between service and customer.
+3. Since monthly charges have some association with churn rate, competitive pricing may be beneficial to retaining customers. Most people who have internet services tend to switch services depending on pricing and quality of service. If we can manage to offer competitive pricing while ensuring quality of service, potential for growth would be significant.
+4. Since month-to-month contract types yield the highest churn and 2-year contracts yield the lowest churn, we can observe that low commitment contract types are more likely to result in churn than longer contract types. In this scenario, the company would benefit from incentivizing customers to switch to longer contract types. There are a variety of incentives the company could implement, such as monthly bill discount, setup and/or equipment fee reduction, loyalty rewards, etc.
+
+It is important to note that qualitative feedback and reasoning for churn is not available in this dataset. We have no knowledge of why customers are discontinuing their services. Customer feedback tools would be extremely beneficial to making solidified analysis and subsequent recommendations. 
+
+To measure the effectiveness of these suggestions over a 12 month period, you could observe
+1. Churn rate
+2. Revenue per customer
+3. Contract conversion rate
+4. Incentive cost analysis
+
